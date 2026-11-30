@@ -4,7 +4,7 @@ import { fileURLToPath } from 'node:url';
 import { PAGE_ROUTES, renderPage, loadPageTemplate } from './lib/pages.mjs';
 
 const root = dirname(fileURLToPath(import.meta.url));
-const files = ['styles.css', 'script.js', 'favicon.png', 'favicon.ico', 'apple-touch-icon.png'];
+const files = ['styles.css', 'script.js', 'prototipo.css', 'prototipo.js', 'favicon.png', 'favicon.ico', 'apple-touch-icon.png'];
 const publicUrl = process.env.SITE_URL || (process.env.VERCEL_PROJECT_PRODUCTION_URL ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}` : null);
 let publicOrigin;
 if (publicUrl) {
