@@ -590,16 +590,18 @@ footer.site .brand{color:#fff;margin-bottom:12px}
     <div class="table-wrap"><table class="compare">
       <thead><tr><th>Funcionalidad</th><th>FREE</th><th>SMART</th><th>PRO</th><th>ELITE</th></tr></thead>
       <tbody>
-        <tr><td>Escaneo ATS de tu CV</td><td>1 al mes</td><td>Ilimitado</td><td>Ilimitado</td><td>Ilimitado</td></tr>
+        <tr><td>Escaneo ATS y score de compatibilidad</td><td>1 al mes</td><td >Ilimitado</td><td>Ilimitado</td><td>Ilimitado</td></tr>
         <tr><td>Transformación a formato ATS</td><td>1 vez</td><td class="y">✓</td><td class="y">✓</td><td class="y">✓</td></tr>
-        <tr><td>Palabras clave por oferta</td><td class="n">—</td><td class="y">✓</td><td class="y">✓</td><td class="y">✓</td></tr>
-        <tr><td>Asistente IA Nexo</td><td>Básico</td><td>Completo</td><td>Completo</td><td>Completo</td></tr>
-        <tr><td>Retos semanales y créditos</td><td class="y">✓</td><td class="y">✓</td><td class="y">✓</td><td class="y">✓</td></tr>
-        <tr><td>Revisión de CV por la comunidad (P2P)</td><td class="n">—</td><td class="n">—</td><td>2 al mes</td><td>Ilimitada</td></tr>
-        <tr><td>Optimización de perfil LinkedIn</td><td class="n">—</td><td class="n">—</td><td class="y">✓</td><td class="y">✓</td></tr>
-        <tr><td>Simulador de entrevistas</td><td class="n">—</td><td class="n">—</td><td class="y">✓</td><td class="y">✓</td></tr>
-        <tr><td>Mentoría 1 a 1 con alumni</td><td class="n">—</td><td class="n">—</td><td class="n">—</td><td>1 al mes</td></tr>
-        <tr><td>Prioridad en ofertas de empresas aliadas</td><td class="n">—</td><td class="n">—</td><td class="n">—</td><td class="y">✓</td></tr>
+        <tr><td>Plantillas ATS, retos y créditos</td><td class="y">✓</td><td class="y">✓</td><td class="y">✓</td><td class="y">✓</td></tr>
+        <tr><td>Asistente IA Nexo</td><td class="y">✓</td><td class="y">✓</td><td class="y">✓</td><td class="y">✓</td></tr>
+        <tr><td>Optimización con IA por vacante y sugerencias</td><td class="n">—</td><td class="y">✓</td><td class="y">✓</td><td class="y">✓</td></tr>
+        <tr><td>Historial de versiones del CV</td><td class="n">—</td><td class="y">✓</td><td class="y">✓</td><td class="y">✓</td></tr>
+        <tr><td>Tracker de postulaciones y alertas de vacantes</td><td class="n">—</td><td class="y">✓</td><td class="y">✓</td><td class="y">✓</td></tr>
+        <tr><td>Revisión de pares y comentarios al CV</td><td class="n">—</td><td class="n">—</td><td class="y">✓</td><td class="y">✓</td></tr>
+        <tr><td>Grupos por carrera y mentores</td><td class="n">—</td><td class="n">—</td><td class="y">✓</td><td class="y">✓</td></tr>
+        <tr><td>Reputación e insignias P2P</td><td class="n">—</td><td class="n">—</td><td class="y">✓</td><td class="y">✓</td></tr>
+        <tr><td>Ruta de empleabilidad y siguiente paso</td><td class="n">—</td><td class="n">—</td><td class="n">—</td><td class="y">✓</td></tr>
+        <tr><td>Tendencias y matching por sector</td><td class="n">—</td><td class="n">—</td><td class="n">—</td><td class="y">✓</td></tr>
         <tr><td>Precio mensual</td><td><b>S/ 0</b></td><td><b>S/ 15</b></td><td><b>S/ 25</b></td><td><b>S/ 40</b></td></tr>
       </tbody></table></div>
   </div></section>
@@ -609,7 +611,7 @@ footer.site .brand{color:#fff;margin-bottom:12px}
     <div class="grid g3">
       <blockquote class="card quote" style="margin:0"><span class="tag">SMART</span><p style="margin-top:12px">“Con escaneos ilimitados probé mi CV contra 12 avisos en una tarde. Ahí vi que me faltaba ‘Power BI’ en casi todos.”</p><footer><span class="avatar">DR</span><b>Diego R.</b></footer></blockquote>
       <blockquote class="card quote" style="margin:0"><span class="tag tag-lilac">PRO</span><p style="margin-top:12px">“La revisión de una alumni de marketing me cambió el enfoque. Fue como tener una amiga en el área de selección.”</p><footer><span class="avatar">CV</span><b>Camila V.</b></footer></blockquote>
-      <blockquote class="card quote" style="margin:0"><span class="tag tag-warn">ELITE</span><p style="margin-top:12px">“La mentoría 1 a 1 me preparó para la entrevista final. Entré a prácticas en una consultora.”</p><footer><span class="avatar">AT</span><b>Andrea T.</b></footer></blockquote>
+      <blockquote class="card quote" style="margin:0"><span class="tag tag-warn">ELITE</span><p style="margin-top:12px">“La ruta de empleabilidad y el matching por sector me mostraron a qué empresas apuntar. Entré a prácticas en una consultora.”</p><footer><span class="avatar">AT</span><b>Andrea T.</b></footer></blockquote>
     </div>
     <p class="disclaimer">Testimonios ilustrativos del proyecto académico.</p>
   </div></section>
@@ -1214,15 +1216,15 @@ render();
 (function(){
 'use strict';
 /* ====== Configuración ====== */
-const WA_NUMBER='51900000000'; // ← reemplazar por el número real de WhatsApp Business
+const WA_NUMBER='51987654321'; // ← reemplazar por el número real de WhatsApp Business
 const VIDEO_URL=''; // ← pegar aquí el enlace de YouTube del video de presentación (ej. https://www.youtube.com/watch?v=XXXX)
 const PRICES={FREE:0,SMART:15,PRO:25,ELITE:40};
 const SUB={FREE:'Primer Paso',SMART:'CV Inteligente',PRO:'Red Profesional',ELITE:'Talento Imparable'};
 const FEATS={
- FREE:['1 escaneo ATS al mes','Score de compatibilidad','1 transformación de formato','Retos semanales y créditos','Nexo básico'],
- SMART:['Escaneos ATS ilimitados','Palabras clave por cada oferta','Transformaciones ilimitadas','Nexo completo','Plantillas ATS por carrera'],
- PRO:['Todo lo de SMART','2 revisiones P2P de alumni al mes','Optimización de LinkedIn','Simulador de entrevistas','Grupos por carrera'],
- ELITE:['Todo lo de PRO','Revisiones P2P ilimitadas','Mentoría 1 a 1 mensual','Prioridad con empresas aliadas','Reporte de progreso']};
+ FREE:['1 escaneo ATS al mes y score','1 transformación de formato','Plantillas ATS','Retos semanales y créditos','Comunidad P2P y Nexo'],
+ SMART:['Todo lo de FREE, ilimitado','Optimización con IA por vacante','Sugerencias de mejora','Historial de versiones del CV','Tracker de postulaciones y alertas'],
+ PRO:['Todo lo de SMART','Revisión de pares (P2P)','Comentarios al CV','Grupos por carrera y mentores','Reputación e insignias'],
+ ELITE:['Todo lo de PRO','Ruta de empleabilidad','Mi siguiente paso','Tendencias del sector','Matching por sector']};
 const WEBINAR=new Date('2026-12-10T19:00:00-05:00');
 const store={get(k){try{return JSON.parse(localStorage.getItem('vt_'+k))}catch(e){return null}},set(k,v){try{localStorage.setItem('vt_'+k,JSON.stringify(v))}catch(e){}}};
 const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
@@ -1246,7 +1248,7 @@ function wireWA(root=document){$$('[data-wa]',root).forEach(a=>{a.href=waLink(a.
 /* ====== Router ====== */
 const VIEWS=['inicio','prueba-gratuita','planes','registro','descargar-app','programas','webinar','blog','equipo'];
 const TITLES={inicio:'VisibleTalent · Algoritmos superados, grandes oportunidades','prueba-gratuita':'Test de Visibilidad ATS gratis · VisibleTalent',planes:'Planes y precios · VisibleTalent',registro:'Crea tu cuenta · VisibleTalent','descargar-app':'Descarga la app · VisibleTalent',webinar:'Webinar gratuito · VisibleTalent',programas:'Programas · VisibleTalent',blog:'Blog · VisibleTalent',equipo:'Nosotros · VisibleTalent'};
-function parseHash(){let h=location.hash.replace(/^#\/?/,'');if(!location.hash){const p=location.pathname.replace(/\/+$/,'').split('/').pop().replace(/\.html$/,'');if(p&&p!=='index')h=p+location.search}const [path,qs]=h.split('?');return {view:path||'inicio',q:new URLSearchParams(qs||'')}}
+function parseHash(){let h=location.hash.replace(/^#\/?/,'');if(!location.hash){const p=location.pathname.replace(/\/+$/,'').split('/').pop().replace(/\.html$/,'');if(p&&VIEWS.includes(p))h=p+location.search}const [path,qs]=h.split('?');return {view:path||'inicio',q:new URLSearchParams(qs||'')}}
 function route(){
   const {view,q}=parseHash();const v=VIEWS.includes(view)?view:'404';
   $$('.view').forEach(s=>s.classList.toggle('on',s.dataset.view===v));
