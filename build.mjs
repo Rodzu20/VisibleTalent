@@ -26,3 +26,14 @@ for (const pathname of Object.keys(PAGE_ROUTES)) {
   await writeFile(join(root, 'dist', filename), renderPage(template, pathname, publicOrigin), 'utf8');
 }
 console.log(`VisibleTalent: ${Object.keys(PAGE_ROUTES).length} páginas con URL propia y ${files.length} recursos preparados en dist/.`);
+
+
+// Versión completa de la web (TB2): una sola página con todas las vistas.
+// Se publica en cada URL para que /planes, /webinar, /programas, etc. abran directo en su sección.
+const site = await readFile(join(root, 'site', 'index.html'), 'utf8');
+const routes = new Set([...Object.keys(PAGE_ROUTES), '/programas']);
+for (const pathname of routes) {
+  const filename = pathname === '/' ? 'index.html' : `${pathname.slice(1)}.html`;
+  await writeFile(join(root, 'dist', filename), site, 'utf8');
+}
+console.log(`VisibleTalent: web completa publicada en ${routes.size} rutas.`);
